@@ -1,5 +1,5 @@
 # Ex01 Portfolio
-## Date:
+## Date:24.07.26
 
 ## AIM
 To create a Portfolio using HTML and CSS.
@@ -203,7 +203,7 @@ html
 </body>
 </html>
 css
-```
+
 /* --- Root Color Variables --- */
 :root {
   --bg-color: #0b0f19;
@@ -664,8 +664,9 @@ footer {
   }
 }
 ```
-## OUTPUT
-pro1/Screenshot 2026-07-24 141544.png
 
+## OUTPUT
+
+![alt text](<pro1/Screenshot 2026-07-24 141544.png>)
 ## RESULT
 The program for creating Portfolio using HTML and CSS is executed successfully.
