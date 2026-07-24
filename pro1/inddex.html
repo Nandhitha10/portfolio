@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nandhitha S— Interactive Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Background Animated Orbs -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#" class="logo"><span class="gradient-text">Nandhitha</span>.dev</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>NANDHITHA SEKKIZHAR</h1>
+        <div class="badge">✨ Available for freelance work</div>
+        <h1>Creative <span class="gradient-text">Developer</span> & Visual Designer</h1>
+        <p class="subtitle">I craft high-performance, interactive, and beautifully designed web experiences that bring ideas to life.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn primary-btn">Explore Work <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#contact" class="btn secondary-btn">Let's Talk</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="image-glow"></div>
+        <img src="image.jpg"  class="hero-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <h2 class="section-title">Technical <span class="gradient-text">Toolkit</span></h2>
+    <div class="skills-container">
+      <div class="skill-chip"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</div>
+      <div class="skill-chip"><i class="fa-brands fa-react"></i> React.js</div>
+      <div class="skill-chip"><i class="fa-brands fa-html5"></i> HTML5 / CSS3</div>
+      <div class="skill-chip"><i class="fa-solid fa-wind"></i> Tailwind CSS</div>
+      <div class="skill-chip"><i class="fa-brands fa-figma"></i> UI/UX Design</div>
+      <div class="skill-chip"><i class="fa-brands fa-node-js"></i> Node.js</div>
+    </div>
+  </section>
+
+  <!-- Projects Section with Interactive Filters -->
+  <section id="projects" class="projects">
+    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+    
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web Apps</button>
+      <button class="filter-btn" data-filter="design">UI/UX Design</button>
+    </div>
+
+    <div class="project-grid">
+      <!-- Card 1 -->
+      <div class="project-card" data-category="web">
+        <div class="card-img-container">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="Project 1">
+          <div class="card-overlay">
+            <a href="#" class="icon-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="tag">Web App</span>
+          <h3>Analytics Dashboard</h3>
+          <p>Real-time data visualization tool with custom dark mode charts.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="project-card" data-category="design">
+        <div class="card-img-container">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Project 2">
+          <div class="card-overlay">
+            <a href="#" class="icon-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="tag">UI/UX Design</span>
+          <h3>Neon Crypto Wallet</h3>
+          <p>Mobile web app interface design tailored for modern crypto assets.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="project-card" data-category="web">
+        <div class="card-img-container">
+          <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="Project 3">
+          <div class="card-overlay">
+            <a href="#" class="icon-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="tag">Web App</span>
+          <h3>AI Studio Suite</h3>
+          <p>Generative art platform interface with integrated canvas controls.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Contact Section -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+    <p>Got a project idea or just want to chat? Drop a message!</p>
+    
+    <form class="contact-form" id="portfolio-form">
+      <div class="input-group">
+        <input type="text" id="name" placeholder="Your Name" required>
+      </div>
+      <div class="input-group">
+        <input type="email" id="email" placeholder="Your Email" required>
+      </div>
+      <div class="input-group">
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn primary-btn full-width">
+        <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </form>
+  </section>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="toast">Message sent successfully! 🚀</div>
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
